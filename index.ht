@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para a minha pessoa favorita ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffe5ec, #ffd6e0, #fce1f1);
+      font-family: "Poppins", sans-serif;
+      text-align: center;
+    }
+
+    h1 {
+      color: #e91e63;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background-color: #ff4d6d;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      padding: 15px 30px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #ff758f;
+      transform: scale(1.05);
+    }
+
+    .mensagem {
+      display: none;
+      background: white;
+      color: #333;
+      margin-top: 30px;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      font-size: 1.1rem;
+      max-width: 80%;
+    }
+
+    .corações {
+      font-size: 1.5rem;
+      color: #ff4d6d;
+      margin-top: 15px;
+      animation: pulsar 1.2s infinite alternate;
+    }
+
+    @keyframes pulsar {
+      from { transform: scale(1); }
+      to { transform: scale(1.2); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💖 Para a minha pessoa favorita 💖</h1>
+
+  <button id="botao">❤️ Clique aqui ❤️</button>
+
+  <div class="mensagem" id="mensagem">
+    <p>💌 Só pra lembrar que você é mais forte do que imagina e que eu tenho muito orgulho de ser sua filha 💕</p>
+    <div class="corações">❤️💖💞💝💘</div>
+  </div>
+
+  <script>
+    const botao = document.getElementById("botao");
+    const mensagem = document.getElementById("mensagem");
+
+    botao.addEventListener("click", () => {
+      mensagem.style.display = "block";
+      botao.style.display = "none";
+    });
+  </script>
+
+</body>
+</html>
+
